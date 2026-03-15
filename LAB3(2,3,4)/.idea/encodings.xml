@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Animal.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Animal.h" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Bird.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Bird.h" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Demo.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Demo.h" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Fish.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Fish.h" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/FlyingBird.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/FlyingBird.h" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Human.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Human.h" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Student.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Student.h" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Sum.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Sum.h" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Teacher.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/Teacher.h" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/cubeSum.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/cubeSum.h" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/main.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/sqrtSum.cpp" charset="IBM866" />
+    <file url="file://$PROJECT_DIR$/sqrtSum.h" charset="IBM866" />
+  </component>
+</project>
